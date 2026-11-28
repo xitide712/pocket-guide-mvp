@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and databases
+*.db
+*.sqlite
+*.sqlite3
+data/
+datasets/
+
+# WeChat Developer Tools private/local config
+project.private.config.json
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build artifacts
+dist/
+build/
+node_modules/
